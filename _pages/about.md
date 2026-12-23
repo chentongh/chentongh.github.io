@@ -68,7 +68,7 @@ redirect_from:
         <li>
           <p class="publication-title">Regularity-Aware Stochastic MGDA with Adaptive Conflict-Avoidant Update Direction Control</p>
           <p class="publication-authors"><strong>Chentong Huang</strong> and Lisha Chen</p>
-          <p class="publication-venue"><em>60th Annual Asilomar Conference on Signals, Systems, and Computers</em><span class="publication-links"><a href="https://arxiv.org/abs/2607.15412">Paper</a><a href="https://github.com/chentongh/MoRe_Moo">Code</a></span></p>
+          <p class="publication-venue"><em>60th Annual Asilomar Conference on Signals, Systems, and Computers</em><span class="publication-links"><a href="https://arxiv.org/pdf/2607.15412">Paper</a><a href="https://github.com/chentongh/MoRe_Moo">Code</a></span></p>
         </li>
         <li>
           <p class="publication-title">Bidomain Uncertainty Gated Recursive Network for Pan-sharpening</p>
